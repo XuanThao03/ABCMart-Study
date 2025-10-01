@@ -1,7 +1,13 @@
+@import "tailwindcss";
+@theme {
+  --color-primary-green: #78d64b;
+}
+
 #root {
-  max-width: 1280px;
+  height: 100%;
+  width: 100%;
   margin: 0 auto;
-  padding: 2rem;
+  /* padding: 2rem; */
   text-align: center;
 }
 
@@ -39,4 +45,7 @@
 
 .read-the-docs {
   color: #888;
+}
+i {
+  line-height: unset !important;
 }
